@@ -1,7 +1,7 @@
 {
   "name": "PWA Geolocalización",
   "short_name": "GeoPWA",
-  "start_url": "/GeoPWAMCO",
+  "start_url": "/GeoPWAMCO/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#2563eb",
